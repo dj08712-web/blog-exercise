@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ink-50 text-ink-900 antialiased;
+  background-image:
+    radial-gradient(ellipse at top, rgba(196, 92, 38, 0.08), transparent 55%),
+    linear-gradient(180deg, #f7f5f2 0%, #ebe6df 100%);
+  min-height: 100vh;
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-3xl px-5 sm:px-6;
+  }
+
+  .prose-blog {
+    @apply prose prose-stone max-w-none
+      prose-headings:font-serif prose-headings:font-semibold prose-headings:text-ink-900
+      prose-p:text-ink-800 prose-p:leading-relaxed
+      prose-a:text-accent prose-a:no-underline hover:prose-a:underline
+      prose-code:rounded prose-code:bg-ink-100 prose-code:px-1.5 prose-code:py-0.5
+      prose-code:before:content-none prose-code:after:content-none
+      prose-pre:bg-ink-900 prose-pre:text-ink-50
+      prose-blockquote:border-accent prose-blockquote:text-ink-700;
+  }
+}
